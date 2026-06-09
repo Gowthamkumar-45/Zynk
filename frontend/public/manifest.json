@@ -1,0 +1,9 @@
+{
+  "short_name": "ZNYK Cricket",
+  "name": "ZNYK Cricket — 3D Cricket Kits Store",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0b3d2c",
+  "background_color": "#06170f"
+}
